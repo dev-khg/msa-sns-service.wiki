@@ -1,1 +1,2 @@
 - [요구사항 명세서](https://github.com/dev-khg/preorder/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD-%EB%AA%85%EC%84%B8%EC%84%9C)
+- [ERD](https://github.com/dev-khg/preorder/wiki/Entity-Relationship-Diagram)
